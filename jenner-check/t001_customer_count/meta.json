@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "b5010800ac42ba6cf92e7c3f7573f1ae7cb5f9d5",
+  "source_commit": "cfc72d961dcf02cb284ed804ad9a0695ef7a6103",
+  "tier": "real_data",
+  "notes": "Customer_Count.sql counts customers by gender. Wrapped as PROC SQL and run against a 10-row sample customers table (6 F / 4 M) defined in autoexec.sas; GROUP BY aggregation logic is unchanged."
+}

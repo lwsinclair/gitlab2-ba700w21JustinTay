@@ -1,0 +1,4 @@
+gender  customer_count
+------  --------------
+     F               6
+     M               4
